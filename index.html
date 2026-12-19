@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b35">
+  <meta name="description" content="Système d'information hospitalier">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>SIH — Gestion hospitalière</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">+</span><span><b>SIH</b><small>Système d'information hospitalier</small></span></a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    <div class="top-actions"><span class="status-dot"></span><span>Mode démonstration</span></div>
+  </header>
+  <aside class="sidebar" id="sidebar">
+    <div class="profile"><div class="avatar">AD</div><div><b>Administrateur</b><small>Gestion hospitalière</small></div></div>
+    <p class="nav-label">MENU PRINCIPAL</p>
+    <nav id="navigation">
+      <button class="nav-item active" data-view="dashboard">▦ <span>Tableau de bord</span></button>
+      <button class="nav-item" data-view="patients">♙ <span>Patients</span></button>
+      <button class="nav-item" data-view="appointments">▣ <span>Rendez-vous</span></button>
+      <button class="nav-item" data-view="consultations">✚ <span>Consultations</span></button>
+      <button class="nav-item" data-view="records">▤ <span>Dossiers médicaux</span></button>
+      <button class="nav-item" data-view="laboratory">⚗ <span>Laboratoire</span></button>
+      <button class="nav-item" data-view="pharmacy">♧ <span>Pharmacie & stocks</span></button>
+      <button class="nav-item" data-view="billing">▤ <span>Facturation</span></button>
+      <button class="nav-item" data-view="reports">▥ <span>Rapports & statistiques</span></button>
+    </nav>
+    <div class="sidebar-foot">SIH · Version initiale</div>
+  </aside>
+  <main class="main" id="main">
+    <section class="page-heading"><div><p class="eyebrow">VUE GÉNÉRALE</p><h1 id="pageTitle">Tableau de bord</h1><p id="pageSubtitle">Suivi des activités de l'établissement hospitalier.</p></div><span class="date-chip" id="today"></span></section>
+    <section id="view"></section>
+    <footer>© <span id="year"></span> SIH — Système d'information hospitalier</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
